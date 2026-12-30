@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!collect.py
+!score.py
+!test_pipeline.py
+!synthetic.csv
